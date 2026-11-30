@@ -23,6 +23,6 @@ public class Runner {
         Operation operation = new Operation(driver);
         SausLog sauseLog = new SausLog(driver);
         operation.loadPage();
-        sauseLog.SetLogSearch();
+        sauseLog.setLogSearch();
     }
 }

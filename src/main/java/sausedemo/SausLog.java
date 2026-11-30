@@ -8,14 +8,14 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
 
 
-public class SausLog { ;
+public class SausLog {
   public WebDriver driver;
     public SausLog (WebDriver driver) {
         this.driver = driver;
     }
-    public void SetLogSearch(){
+    public void setLogSearch(){
         WebElement searchLog=driver.findElement(By.id("user-name"));
-        searchLog.sendKeys("standard-user");
+        searchLog.sendKeys("standard_user");
         WebElement searchPass= driver.findElement(By.id("password"));
         searchPass.sendKeys("secret_sauce");
         WebElement buttonLogin= driver.findElement(By.id("login-button"));
