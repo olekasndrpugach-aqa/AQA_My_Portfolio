@@ -20,7 +20,6 @@ public class SausLog {
         searchPass.sendKeys("secret_sauce");
         WebElement buttonLogin= driver.findElement(By.id("login-button"));
         buttonLogin.click();
-        System.out.println("Log In Successfully");
     }
 
 }
