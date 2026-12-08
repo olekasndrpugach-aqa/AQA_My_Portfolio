@@ -23,7 +23,7 @@ public class Runner {
     }
 
     @Test
-    public void testVLlog() {
+    public void testVaLidlog() {
         Operation operation = new Operation(driver);
         SauceLog sauceLog = new SauceLog(driver);
         operation.loadPage();
@@ -32,7 +32,7 @@ public class Runner {
         System.out.println("Login Sucsesfully");
     }
     @Test
-    public void testNonVLlogUS() {
+    public void testNoVaLidlogUSer() {
         Operation operation = new Operation(driver);
         SauceLog sauceLog = new SauceLog(driver);
         operation.loadPage();
@@ -41,7 +41,7 @@ public class Runner {
         System.out.println("The username field is empty");
     }
     @Test
-public void testNonVLlogPS(){
+public void testNoValidLogPaSword(){
         Operation operation = new Operation(driver);
         SauceLog sauceLog = new SauceLog(driver);
         operation.loadPage();
@@ -56,7 +56,9 @@ public void testAddToCart(){
     InventoryPage inventoryPage=new InventoryPage(driver);
     operation.loadPage();
     sauceLog.setLogSearch("standard_user","secret_sauce");
-    Assert.assertEquals(driver.getCurrentUrl(), "https://www.saucedemo.com/inventory.html", "Login error ");
-
+    inventoryPage.addCart();
+    Assert.assertEquals(inventoryPage.getCartBadgeText(), "1");
 }
+
+
 }
